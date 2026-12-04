@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T06:15:29+00:00",
+  "generated": "2026-12-04T06:20:59+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -15,7 +15,7 @@
       "class": "",
       "distance": "2m 2f 65y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 11,
+      "n": 10,
       "top_horse": "Mode Avion",
       "top_total": 9,
       "sweep": null,
@@ -129,18 +129,6 @@
           "sweep": false
         },
         {
-          "horse": "Itaintmebabe",
-          "cloth": 10,
-          "odds": "66/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
           "horse": "Bloomhill",
           "cloth": 11,
           "odds": "66/1",
@@ -165,7 +153,7 @@
       "class": "",
       "distance": "2m 5f 115y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 19,
+      "n": 16,
       "top_horse": "Depalma",
       "top_total": 8,
       "sweep": null,
@@ -192,18 +180,6 @@
           "rp_rpr": 102,
           "rp": 1,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Mastermind",
-          "cloth": 3,
-          "odds": "",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -360,30 +336,6 @@
           "rp_rpr": 96,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Vroomvroomboo",
-          "cloth": 17,
-          "odds": "",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Doyen Wolf",
-          "cloth": 18,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 96,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -723,23 +675,11 @@
       "class": "",
       "distance": "2m 51y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 19,
+      "n": 15,
       "top_horse": "Whisky Lads",
       "top_total": 10,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Low Kick",
-          "cloth": 1,
-          "odds": "11/4",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 112,
-          "rp": 4,
-          "total": 8,
-          "sweep": false
-        },
         {
           "horse": "Marhaba Ghaiyyath",
           "cloth": 2,
@@ -748,8 +688,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 104,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -808,8 +748,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -844,8 +784,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 111,
-          "rp": 3,
-          "total": 5,
+          "rp": 4,
+          "total": 6,
           "sweep": false
         },
         {
@@ -858,18 +798,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Deralo Ir",
-          "cloth": 12,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -892,8 +820,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 106,
-          "rp": 2,
-          "total": 4,
+          "rp": 3,
+          "total": 5,
           "sweep": false
         },
         {
@@ -904,30 +832,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 97,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Wungudi",
-          "cloth": 16,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Cetshwayo",
-          "cloth": 17,
-          "odds": "33/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
           "rp": 0,
           "total": 1,
           "sweep": false
@@ -1371,7 +1275,7 @@
       "class": "",
       "distance": "2m 51y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 18,
+      "n": 15,
       "top_horse": "The Monkey Pole",
       "top_total": 9,
       "sweep": null,
@@ -1521,18 +1425,6 @@
           "sweep": false
         },
         {
-          "horse": "Booklight",
-          "cloth": 13,
-          "odds": "25/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Nugentstown Sue",
           "cloth": 14,
           "odds": "25/1",
@@ -1554,30 +1446,6 @@
           "rp_rpr": 102,
           "rp": 2,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Frontier Rose",
-          "cloth": 16,
-          "odds": "14/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Crystal Yeats",
-          "cloth": 17,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -1605,7 +1473,7 @@
       "class": "5",
       "distance": "2m 3f 34y",
       "going": "Good to soft-soft in places",
-      "n": 11,
+      "n": 10,
       "top_horse": "Ostrava Du Berlais",
       "top_total": 10,
       "sweep": null,
@@ -1626,18 +1494,6 @@
           "horse": "Noble Recall",
           "cloth": 2,
           "odds": "5/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 100,
-          "rp": 3,
-          "total": 6,
-          "sweep": false
-        },
-        {
-          "horse": "Mersey Street",
-          "cloth": 3,
-          "odds": "5/1",
           "tf": 3,
           "atr": 0,
           "atr_rating": null,
@@ -1755,7 +1611,7 @@
       "class": "",
       "distance": "2m 6f 154y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 17,
+      "n": 16,
       "top_horse": "Caprison",
       "top_total": 10,
       "sweep": null,
@@ -1917,18 +1773,6 @@
           "sweep": false
         },
         {
-          "horse": "Gethegoodtimesroll",
-          "cloth": 14,
-          "odds": "10/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Lady Cosmo",
           "cloth": 15,
           "odds": "25/1",
@@ -1977,7 +1821,7 @@
       "class": "",
       "distance": "2m 6f 154y",
       "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
-      "n": 19,
+      "n": 16,
       "top_horse": "Eaglewood",
       "top_total": 8,
       "sweep": null,
@@ -2028,18 +1872,6 @@
           "rp_rpr": 100,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Bethpage Theatre",
-          "cloth": 5,
-          "odds": "8/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 103,
-          "rp": 3,
-          "total": 6,
           "sweep": false
         },
         {
@@ -2146,30 +1978,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 95,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Datzdjazz",
-          "cloth": 15,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 74,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Grace's Legacy",
-          "cloth": 16,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
           "rp": 0,
           "total": 2,
           "sweep": false
@@ -3213,7 +3021,7 @@
       "class": "6",
       "distance": "1m 13y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Keats House",
       "top_total": 10,
       "sweep": null,
@@ -3324,18 +3132,6 @@
           "rp_rpr": 70,
           "rp": 2,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Phidias Ovation",
-          "cloth": 10,
-          "odds": "100/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 72,
-          "rp": 4,
-          "total": 5,
           "sweep": false
         }
       ],
@@ -3489,7 +3285,7 @@
       "class": "6",
       "distance": "6f 16y",
       "going": "Standard",
-      "n": 14,
+      "n": 13,
       "top_horse": "Orange Emperor",
       "top_total": 9,
       "sweep": null,
@@ -3646,18 +3442,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 63,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Cosmic Bond",
-          "cloth": 14,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 62,
           "rp": 0,
           "total": 2,
           "sweep": false
