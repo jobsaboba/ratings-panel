@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T06:01:08+00:00",
+  "generated": "2026-12-07T06:10:52+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -201,7 +201,7 @@
       "class": "",
       "distance": "2m 1f 75y",
       "going": "Yielding to soft-yielding in places",
-      "n": 23,
+      "n": 20,
       "top_horse": "Bon Bon Fizz",
       "top_total": 10,
       "sweep": null,
@@ -411,30 +411,6 @@
           "sweep": false
         },
         {
-          "horse": "Clounanna",
-          "cloth": 18,
-          "odds": "20/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Kheops Succes",
-          "cloth": 19,
-          "odds": "20/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Miracle Mile",
           "cloth": 20,
           "odds": "33/1",
@@ -450,18 +426,6 @@
           "horse": "Breac In The Box",
           "cloth": 21,
           "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Onlyonecece",
-          "cloth": 22,
-          "odds": "50/1",
           "tf": 2,
           "atr": 0,
           "atr_rating": null,
@@ -495,7 +459,7 @@
       "class": "4",
       "distance": "2m 4f 189y",
       "going": "Good to soft-good in places (prec inspection 8am)",
-      "n": 11,
+      "n": 10,
       "top_horse": "Divine Diva",
       "top_total": 9,
       "sweep": null,
@@ -558,18 +522,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Loveatfirstglance",
-          "cloth": 6,
-          "odds": "13/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
@@ -771,7 +723,7 @@
       "class": "",
       "distance": "2m 1f 75y",
       "going": "Yielding to soft-yielding in places",
-      "n": 23,
+      "n": 20,
       "top_horse": "Kildinan Lass",
       "top_total": 7,
       "sweep": null,
@@ -969,18 +921,6 @@
           "sweep": false
         },
         {
-          "horse": "Two Tall",
-          "cloth": 17,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Wungudi",
           "cloth": 18,
           "odds": "33/1",
@@ -1008,30 +948,6 @@
           "horse": "Mineola Farloe",
           "cloth": 20,
           "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Toor Beag",
-          "cloth": 21,
-          "odds": "66/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Builtforglory",
-          "cloth": 22,
-          "odds": "66/1",
           "tf": 2,
           "atr": 0,
           "atr_rating": null,
@@ -1275,7 +1191,7 @@
       "class": "4",
       "distance": "1m 7f 171y",
       "going": "Good-good to soft in places",
-      "n": 16,
+      "n": 15,
       "top_horse": "Forthfactor",
       "top_total": 10,
       "sweep": null,
@@ -1302,18 +1218,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Emerald Quest",
-          "cloth": 3,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 121,
-          "rp": 3,
-          "total": 6,
           "sweep": false
         },
         {
@@ -1360,8 +1264,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 116,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -1372,8 +1276,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 98,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -1384,8 +1288,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -1444,8 +1348,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 98,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -1485,7 +1389,7 @@
       "class": "1",
       "distance": "3m 80y",
       "going": "Yielding to soft-yielding in places",
-      "n": 9,
+      "n": 8,
       "top_horse": "Theflyingking",
       "top_total": 5,
       "sweep": null,
@@ -1536,18 +1440,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Zambezi Moon",
-          "cloth": 5,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -1749,7 +1641,7 @@
       "class": "4",
       "distance": "2m 7f 129y",
       "going": "Good-good to soft in places",
-      "n": 11,
+      "n": 10,
       "top_horse": "Two To Tango",
       "top_total": 9,
       "sweep": null,
@@ -1860,18 +1752,6 @@
           "rp_rpr": 120,
           "rp": 3,
           "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Grand Teton",
-          "cloth": 10,
-          "odds": "16/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
           "sweep": false
         },
         {
@@ -2049,7 +1929,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Yielding to soft-yielding in places",
-      "n": 27,
+      "n": 24,
       "top_horse": "Allo Al Khawaneej",
       "top_total": 9,
       "sweep": null,
@@ -2271,18 +2151,6 @@
           "sweep": false
         },
         {
-          "horse": "Airds Moss",
-          "cloth": 19,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 111,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Galavanting George",
           "cloth": 20,
           "odds": "20/1",
@@ -2331,18 +2199,6 @@
           "sweep": false
         },
         {
-          "horse": "Sock It To Me",
-          "cloth": 24,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Ivybrook",
           "cloth": 25,
           "odds": "33/1",
@@ -2362,18 +2218,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 106,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Man Down",
-          "cloth": 27,
-          "odds": "66/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
           "rp": 0,
           "total": 2,
           "sweep": false
@@ -2505,7 +2349,7 @@
       "class": "1",
       "distance": "1m 7f 171y",
       "going": "Good-good to soft in places",
-      "n": 11,
+      "n": 10,
       "top_horse": "Soleretta",
       "top_total": 5,
       "sweep": null,
@@ -2562,18 +2406,6 @@
           "horse": "Youlooklikeyourmum",
           "cloth": 5,
           "odds": "14/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Stars Align",
-          "cloth": 6,
-          "odds": "12/1",
           "tf": 3,
           "atr": 0,
           "atr_rating": null,
@@ -2655,7 +2487,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Yielding to soft-yielding in places",
-      "n": 27,
+      "n": 24,
       "top_horse": "Tradonthebay",
       "top_total": 8,
       "sweep": null,
@@ -2793,18 +2625,6 @@
           "sweep": false
         },
         {
-          "horse": "Chef's Kiss",
-          "cloth": 12,
-          "odds": "14/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 105,
-          "rp": 1,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "El Arco",
           "cloth": 13,
           "odds": "7/1",
@@ -2812,18 +2632,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "The Eggler",
-          "cloth": 14,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
           "rp": 0,
           "total": 3,
           "sweep": false
@@ -2946,18 +2754,6 @@
           "rp_rpr": 104,
           "rp": 0,
           "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Youknowthecode",
-          "cloth": 25,
-          "odds": "12/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
