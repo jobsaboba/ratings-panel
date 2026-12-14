@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T06:03:00+00:00",
+  "generated": "2026-12-14T06:13:19+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -177,7 +177,7 @@
       "class": "",
       "distance": "2m",
       "going": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft",
-      "n": 18,
+      "n": 17,
       "top_horse": "Combs",
       "top_total": 8,
       "sweep": null,
@@ -216,18 +216,6 @@
           "rp_rpr": 130,
           "rp": 5,
           "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Mo Ghille Mar",
-          "cloth": 4,
-          "odds": "12/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 125,
-          "rp": 1,
-          "total": 2,
           "sweep": false
         },
         {
@@ -411,23 +399,11 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft",
-      "n": 24,
+      "n": 22,
       "top_horse": "Ms Agartha Yeats",
       "top_total": 8,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Rusheen",
-          "cloth": 1,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 120,
-          "rp": 1,
-          "total": 3,
-          "sweep": false
-        },
         {
           "horse": "Who's Going",
           "cloth": 2,
@@ -558,18 +534,6 @@
           "rp_rpr": 113,
           "rp": 0,
           "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Champagne Venture",
-          "cloth": 13,
-          "odds": "16/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 123,
-          "rp": 4,
-          "total": 7,
           "sweep": false
         },
         {
@@ -1539,9 +1503,9 @@
       "class": "",
       "distance": "2m",
       "going": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft",
-      "n": 10,
-      "top_horse": "Stoneyford Lady",
-      "top_total": 10,
+      "n": 9,
+      "top_horse": "Champagne Jury",
+      "top_total": 8,
       "sweep": null,
       "runners": [
         {
@@ -1554,18 +1518,6 @@
           "rp_rpr": 123,
           "rp": 3,
           "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Stoneyford Lady",
-          "cloth": 2,
-          "odds": "5/2",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 125,
-          "rp": 5,
-          "total": 10,
           "sweep": false
         },
         {
@@ -2223,7 +2175,7 @@
       "class": "5",
       "distance": "3m 2f 19y",
       "going": "Good to soft-good in places on chase course",
-      "n": 12,
+      "n": 11,
       "top_horse": "I See The Sea",
       "top_total": 10,
       "sweep": null,
@@ -2296,18 +2248,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 107,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Unspeakable",
-          "cloth": 7,
-          "odds": "6/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 108,
           "rp": 1,
           "total": 3,
           "sweep": false
