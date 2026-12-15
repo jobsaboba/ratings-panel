@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T06:13:19+00:00",
+  "generated": "2026-12-15T05:43:13+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -15,7 +15,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 21,
+      "n": 18,
       "top_horse": "Court Compliance",
       "top_total": 8,
       "sweep": null,
@@ -177,18 +177,6 @@
           "sweep": false
         },
         {
-          "horse": "Road Exile",
-          "cloth": 14,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 84,
-          "rp": 2,
-          "total": 4,
-          "sweep": false
-        },
-        {
           "horse": "Let's Go Mans",
           "cloth": 15,
           "odds": "25/1",
@@ -234,30 +222,6 @@
           "rp_rpr": 84,
           "rp": 2,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Bloomhill",
-          "cloth": 19,
-          "odds": "150/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Farnahoe Rebel",
-          "cloth": 20,
-          "odds": "100/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
           "sweep": false
         },
         {
@@ -543,23 +507,11 @@
       "class": "4",
       "distance": "1m 7f 207y",
       "going": "Good-good to soft in places",
-      "n": 10,
-      "top_horse": "Quaviste",
-      "top_total": 10,
+      "n": 9,
+      "top_horse": "Master Roque",
+      "top_total": 9,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Quaviste",
-          "cloth": 1,
-          "odds": "10/11",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 122,
-          "rp": 5,
-          "total": 10,
-          "sweep": false
-        },
         {
           "horse": "Monrocco Moonlight",
           "cloth": 2,
@@ -568,8 +520,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 81,
-          "rp": 1,
-          "total": 3,
+          "rp": 2,
+          "total": 4,
           "sweep": false
         },
         {
@@ -580,8 +532,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 119,
-          "rp": 4,
-          "total": 8,
+          "rp": 5,
+          "total": 9,
           "sweep": false
         },
         {
@@ -592,8 +544,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 117,
-          "rp": 3,
-          "total": 7,
+          "rp": 4,
+          "total": 8,
           "sweep": false
         },
         {
@@ -616,8 +568,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 93,
-          "rp": 2,
-          "total": 4,
+          "rp": 3,
+          "total": 5,
           "sweep": false
         },
         {
@@ -819,7 +771,7 @@
       "class": "",
       "distance": "2m 1f 40y",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 13,
+      "n": 12,
       "top_horse": "Noon Blu Dodville",
       "top_total": 10,
       "sweep": null,
@@ -846,18 +798,6 @@
           "rp_rpr": 112,
           "rp": 5,
           "total": 10,
-          "sweep": false
-        },
-        {
-          "horse": "Gynto",
-          "cloth": 3,
-          "odds": "6/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
           "sweep": false
         },
         {
@@ -993,7 +933,7 @@
       "class": "",
       "distance": "2m 3f",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 16,
+      "n": 15,
       "top_horse": "Gallows Hill",
       "top_total": 10,
       "sweep": null,
@@ -1030,8 +970,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 95,
-          "rp": 3,
-          "total": 5,
+          "rp": 4,
+          "total": 6,
           "sweep": false
         },
         {
@@ -1054,8 +994,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 68,
-          "rp": 2,
-          "total": 4,
+          "rp": 3,
+          "total": 5,
           "sweep": false
         },
         {
@@ -1068,18 +1008,6 @@
           "rp_rpr": 117,
           "rp": 5,
           "total": 10,
-          "sweep": false
-        },
-        {
-          "horse": "Michael Frances",
-          "cloth": 7,
-          "odds": "5/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 107,
-          "rp": 4,
-          "total": 8,
           "sweep": false
         },
         {
@@ -1126,8 +1054,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 64,
-          "rp": 1,
-          "total": 2,
+          "rp": 2,
+          "total": 3,
           "sweep": false
         },
         {
@@ -1138,8 +1066,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 95,
-          "rp": 3,
-          "total": 5,
+          "rp": 4,
+          "total": 6,
           "sweep": false
         },
         {
@@ -1194,120 +1122,6 @@
       "verdicts": {
         "atr": "",
         "rp": "by Alan Sweetman: A Flat winner with a hurdles run under his belt in France, MES CHERS FRERES (nap) may prove too good for these on his Irish debut."
-      }
-    },
-    {
-      "time": "13:30",
-      "meeting": "Plumpton",
-      "name": "Kalm Club Christmas Maiden Hurdle (GBB Race)",
-      "class": "4",
-      "distance": "2m 4f 116y",
-      "going": "Good-good to soft in places",
-      "n": 8,
-      "top_horse": "Fine Tuning",
-      "top_total": 9,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Treasure Born",
-          "cloth": 1,
-          "odds": "6/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Meetmebythelake",
-          "cloth": 2,
-          "odds": "6/5",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Fine Tuning",
-          "cloth": 3,
-          "odds": "7/4",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 119,
-          "rp": 5,
-          "total": 9,
-          "sweep": false
-        },
-        {
-          "horse": "Thats Where Its At",
-          "cloth": 4,
-          "odds": "16/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Alfred Spero",
-          "cloth": 5,
-          "odds": "50/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 94,
-          "rp": 4,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "War Officer",
-          "cloth": 6,
-          "odds": "14/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Dance Again",
-          "cloth": 7,
-          "odds": "66/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Back In Fashion",
-          "cloth": 8,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": "by Ben Hutton: Point winner MEETMEBYTHELAKE finished second in a bumper at Carlisle last month and is taken to break his rules duck."
       }
     },
     {
@@ -1503,7 +1317,7 @@
       "class": "",
       "distance": "2m 3f",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 13,
+      "n": 11,
       "top_horse": "Luxor Love",
       "top_total": 10,
       "sweep": null,
@@ -1638,30 +1452,6 @@
           "rp_rpr": 116,
           "rp": 4,
           "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Last Apache",
-          "cloth": 12,
-          "odds": "66/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Idaho Sunrise",
-          "cloth": 13,
-          "odds": "100/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 84,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         }
       ],
@@ -1953,7 +1743,7 @@
       "class": "",
       "distance": "2m 3f",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 22,
+      "n": 19,
       "top_horse": "Pros And Cons",
       "top_total": 8,
       "sweep": null,
@@ -1968,18 +1758,6 @@
           "rp_rpr": 77,
           "rp": 0,
           "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Cross Of Moanrue",
-          "cloth": 2,
-          "odds": "7/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 105,
-          "rp": 4,
-          "total": 7,
           "sweep": false
         },
         {
@@ -2026,8 +1804,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 87,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -2038,8 +1816,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 81,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -2050,8 +1828,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 102,
-          "rp": 3,
-          "total": 6,
+          "rp": 4,
+          "total": 7,
           "sweep": false
         },
         {
@@ -2139,18 +1917,6 @@
           "sweep": false
         },
         {
-          "horse": "Coq Noir",
-          "cloth": 16,
-          "odds": "25/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Gerrymadiddler",
           "cloth": 17,
           "odds": "33/1",
@@ -2170,8 +1936,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 82,
-          "rp": 1,
-          "total": 3,
+          "rp": 2,
+          "total": 4,
           "sweep": false
         },
         {
@@ -2208,18 +1974,6 @@
           "rp_rpr": 44,
           "rp": 0,
           "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Creevybeg",
-          "cloth": 22,
-          "odds": "150/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
           "sweep": false
         }
       ],
@@ -2397,23 +2151,11 @@
       "class": "",
       "distance": "2m",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 23,
-      "top_horse": "Coole Cafe",
-      "top_total": 7,
+      "n": 19,
+      "top_horse": "Royale Walk",
+      "top_total": 8,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Kirsca De Thaix",
-          "cloth": 1,
-          "odds": "5/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
         {
           "horse": "Latosca Du Houx",
           "cloth": 2,
@@ -2424,18 +2166,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Coole Cafe",
-          "cloth": 3,
-          "odds": "4/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 114,
-          "rp": 4,
-          "total": 7,
           "sweep": false
         },
         {
@@ -2458,8 +2188,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 111,
-          "rp": 3,
-          "total": 7,
+          "rp": 4,
+          "total": 8,
           "sweep": false
         },
         {
@@ -2506,8 +2236,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 99,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -2518,8 +2248,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -2566,8 +2296,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 92,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -2598,18 +2328,6 @@
           "horse": "Big Budgie",
           "cloth": 17,
           "odds": "100/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Are You There",
-          "cloth": 18,
-          "odds": "16/1",
           "tf": 1,
           "atr": 0,
           "atr_rating": null,
@@ -2662,18 +2380,6 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 49,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Quinta Dourada",
-          "cloth": 23,
-          "odds": "200/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
           "rp": 0,
           "total": 1,
           "sweep": false
