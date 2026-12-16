@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T05:43:13+00:00",
+  "generated": "2026-12-16T06:19:13+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -717,7 +717,7 @@
       "class": "6",
       "distance": "6f 20y",
       "going": "Standard",
-      "n": 12,
+      "n": 10,
       "top_horse": "Zoulu Warrior",
       "top_total": 5,
       "sweep": null,
@@ -783,18 +783,6 @@
           "sweep": false
         },
         {
-          "horse": "Havana Joy",
-          "cloth": 6,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Luna Beaux",
           "cloth": 7,
           "odds": "4/1",
@@ -853,18 +841,6 @@
           "rp": 0,
           "total": 2,
           "sweep": false
-        },
-        {
-          "horse": "Penny's Spirit",
-          "cloth": 12,
-          "odds": "14/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
         }
       ],
       "verdicts": {
@@ -879,7 +855,7 @@
       "class": "6",
       "distance": "1m 142y",
       "going": "Standard",
-      "n": 13,
+      "n": 12,
       "top_horse": "King Of Speed",
       "top_total": 5,
       "sweep": null,
@@ -972,18 +948,6 @@
           "horse": "Popeye Doyle",
           "cloth": 8,
           "odds": "8/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "African Spirit",
-          "cloth": 9,
-          "odds": "15/2",
           "tf": 3,
           "atr": 0,
           "atr_rating": null,
