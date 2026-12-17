@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T06:19:13+00:00",
+  "generated": "2026-12-17T06:27:53+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -129,23 +129,11 @@
       "class": "4",
       "distance": "2m 69y",
       "going": "Good",
-      "n": 20,
+      "n": 19,
       "top_horse": "Friendly Glance",
       "top_total": 5,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Red One",
-          "cloth": 1,
-          "odds": "6/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
         {
           "horse": "Windbeneathmywings",
           "cloth": 2,
@@ -963,7 +951,7 @@
       "class": "4",
       "distance": "2m 5f 91y",
       "going": "Soft-heavy in places",
-      "n": 14,
+      "n": 13,
       "top_horse": "Captain Butler",
       "top_total": 5,
       "sweep": null,
@@ -1086,18 +1074,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Coconut Splash",
-          "cloth": 11,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -1299,7 +1275,7 @@
       "class": "3",
       "distance": "2m 3f 187y",
       "going": "Good",
-      "n": 10,
+      "n": 9,
       "top_horse": "Chuggy",
       "top_total": 5,
       "sweep": null,
@@ -1398,18 +1374,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Ukantango",
-          "cloth": 9,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
@@ -1869,120 +1833,6 @@
       }
     },
     {
-      "time": "15:40",
-      "meeting": "Southwell",
-      "name": "AWC Finals Day At Newcastle 26th March Handicap",
-      "class": "5",
-      "distance": "1m 13y",
-      "going": "Standard",
-      "n": 8,
-      "top_horse": "Asian Journey",
-      "top_total": 5,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Danehill Star",
-          "cloth": 1,
-          "odds": "5/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Asian Journey",
-          "cloth": 2,
-          "odds": "15/8",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Captain Parma",
-          "cloth": 3,
-          "odds": "7/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Bowood",
-          "cloth": 4,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Oxford Circus",
-          "cloth": 5,
-          "odds": "5/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Patricia R",
-          "cloth": 6,
-          "odds": "16/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Yaajooz",
-          "cloth": 7,
-          "odds": "12/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Boubyan",
-          "cloth": 8,
-          "odds": "16/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": ""
-      }
-    },
-    {
       "time": "16:10",
       "meeting": "Southwell",
       "name": "AWC Season 14 Maiden Stakes (GBB Race)",
@@ -2127,7 +1977,7 @@
       "class": "6",
       "distance": "6f",
       "going": "Standard to slow",
-      "n": 12,
+      "n": 11,
       "top_horse": "Dashing Donkey",
       "top_total": 5,
       "sweep": null,
@@ -2244,18 +2094,6 @@
           "horse": "Manhattan Mirage",
           "cloth": 10,
           "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Faithful Dream",
-          "cloth": 11,
-          "odds": "33/1",
           "tf": 2,
           "atr": 0,
           "atr_rating": null,
@@ -2739,7 +2577,7 @@
       "class": "",
       "distance": "7f",
       "going": "Standard",
-      "n": 17,
+      "n": 14,
       "top_horse": "Maxims Of Equity",
       "top_total": 5,
       "sweep": null,
@@ -2790,18 +2628,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Dear Theodosia",
-          "cloth": 5,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -2889,18 +2715,6 @@
           "sweep": false
         },
         {
-          "horse": "Mutamarid Lsk",
-          "cloth": 13,
-          "odds": "14/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Shafters Legacy",
           "cloth": 14,
           "odds": "25/1",
@@ -2910,18 +2724,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Carafinn",
-          "cloth": 15,
-          "odds": "15/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
@@ -3123,23 +2925,11 @@
       "class": "",
       "distance": "7f",
       "going": "Standard",
-      "n": 9,
+      "n": 8,
       "top_horse": "Daamberdiplomat",
       "top_total": 5,
       "sweep": null,
       "runners": [
-        {
-          "horse": "Big Gossey",
-          "cloth": 1,
-          "odds": "5/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
         {
           "horse": "Daamberdiplomat",
           "cloth": 2,
@@ -3249,7 +3039,7 @@
       "class": "4",
       "distance": "6f 16y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Kodi Lion",
       "top_total": 5,
       "sweep": null,
@@ -3361,18 +3151,6 @@
           "rp": 0,
           "total": 3,
           "sweep": false
-        },
-        {
-          "horse": "Angel Gabriel",
-          "cloth": 10,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
         }
       ],
       "verdicts": {
@@ -3387,7 +3165,7 @@
       "class": "",
       "distance": "7f",
       "going": "Standard",
-      "n": 17,
+      "n": 14,
       "top_horse": "Desert Of The Sea",
       "top_total": 5,
       "sweep": null,
@@ -3465,18 +3243,6 @@
           "sweep": false
         },
         {
-          "horse": "Exceeding",
-          "cloth": 7,
-          "odds": "7/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Chester Nimitz",
           "cloth": 8,
           "odds": "5/1",
@@ -3537,18 +3303,6 @@
           "sweep": false
         },
         {
-          "horse": "Draiocht",
-          "cloth": 13,
-          "odds": "16/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Trovao Dourado",
           "cloth": 14,
           "odds": "16/1",
@@ -3583,18 +3337,6 @@
           "rp": 0,
           "total": 2,
           "sweep": false
-        },
-        {
-          "horse": "Pure Valour",
-          "cloth": 17,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
         }
       ],
       "verdicts": {
@@ -3609,7 +3351,7 @@
       "class": "",
       "distance": "7f",
       "going": "Standard",
-      "n": 17,
+      "n": 14,
       "top_horse": "Sedro Woolley",
       "top_total": 5,
       "sweep": null,
@@ -3624,18 +3366,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Hastily",
-          "cloth": 2,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -3771,18 +3501,6 @@
           "sweep": false
         },
         {
-          "horse": "Anaverna",
-          "cloth": 14,
-          "odds": "50/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        },
-        {
           "horse": "Never Mind Me",
           "cloth": 15,
           "odds": "50/1",
@@ -3792,18 +3510,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Kayamite",
-          "cloth": 16,
-          "odds": "66/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -3975,120 +3681,6 @@
       }
     },
     {
-      "time": "19:00",
-      "meeting": "Dundalk",
-      "name": "BAR 1 Casino Slots Games & Live Casino Race",
-      "class": "",
-      "distance": "1m",
-      "going": "Standard",
-      "n": 8,
-      "top_horse": "Celestial Order",
-      "top_total": 5,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Celestial Order",
-          "cloth": 1,
-          "odds": "13/8",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Tosca No Candis",
-          "cloth": 2,
-          "odds": "2/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Larry Curly Moe",
-          "cloth": 3,
-          "odds": "4/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Waysong",
-          "cloth": 4,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Shadiya",
-          "cloth": 5,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Bull Market",
-          "cloth": 6,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Miyamoto Musashi",
-          "cloth": 7,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Alpha Betty",
-          "cloth": 8,
-          "odds": "33/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": ""
-      }
-    },
-    {
       "time": "19:15",
       "meeting": "Kempton",
       "name": "Unibet's New VAR Goal Guarantee Handicap (Div 2)",
@@ -4221,7 +3813,7 @@
       "class": "",
       "distance": "1m 4f",
       "going": "Standard",
-      "n": 13,
+      "n": 12,
       "top_horse": "Theorist",
       "top_total": 5,
       "sweep": null,
@@ -4311,18 +3903,6 @@
           "sweep": false
         },
         {
-          "horse": "Seventh Sea",
-          "cloth": 8,
-          "odds": "7/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
           "horse": "Boptothetop",
           "cloth": 9,
           "odds": "100/1",
@@ -4389,127 +3969,13 @@
       }
     },
     {
-      "time": "19:45",
-      "meeting": "Kempton",
-      "name": "Try Unibet's New Smartview Racecards Handicap",
-      "class": "2",
-      "distance": "6f",
-      "going": "Standard to slow",
-      "n": 8,
-      "top_horse": "Annaf",
-      "top_total": 5,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Annaf",
-          "cloth": 1,
-          "odds": "13/8",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Mitbaahy",
-          "cloth": 2,
-          "odds": "5/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Ferrous",
-          "cloth": 3,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Berkshire Whisper",
-          "cloth": 4,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Dandana",
-          "cloth": 5,
-          "odds": "3/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Veblen Good",
-          "cloth": 6,
-          "odds": "11/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Lakers",
-          "cloth": 7,
-          "odds": "16/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Sea Baaeed",
-          "cloth": 8,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": ""
-      }
-    },
-    {
       "time": "20:00",
       "meeting": "Dundalk",
       "name": "DundalkStadium.com Handicap",
       "class": "",
       "distance": "1m 2f 150y",
       "going": "Standard",
-      "n": 17,
+      "n": 14,
       "top_horse": "Movin And Groovin",
       "top_total": 5,
       "sweep": null,
@@ -4575,18 +4041,6 @@
           "sweep": false
         },
         {
-          "horse": "Tachos",
-          "cloth": 6,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Shamacid",
           "cloth": 7,
           "odds": "20/1",
@@ -4596,18 +4050,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Tero D'rosa",
-          "cloth": 8,
-          "odds": "13/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
@@ -4683,18 +4125,6 @@
           "sweep": false
         },
         {
-          "horse": "Riyazanka",
-          "cloth": 15,
-          "odds": "12/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Mendez",
           "cloth": 16,
           "odds": "16/1",
@@ -4731,7 +4161,7 @@
       "class": "6",
       "distance": "7f",
       "going": "Standard to slow",
-      "n": 12,
+      "n": 11,
       "top_horse": "Middleton View",
       "top_total": 5,
       "sweep": null,
@@ -4842,18 +4272,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Rokuni",
-          "cloth": 10,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
