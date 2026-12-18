@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T06:27:53+00:00",
+  "generated": "2026-12-18T06:27:00+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -129,9 +129,9 @@
       "class": "4",
       "distance": "1m 1y",
       "going": "Standard",
-      "n": 11,
-      "top_horse": "The Great Karoo",
-      "top_total": 10,
+      "n": 9,
+      "top_horse": "Quavo",
+      "top_total": 8,
       "sweep": null,
       "runners": [
         {
@@ -168,18 +168,6 @@
           "rp_rpr": 70,
           "rp": 5,
           "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "The Great Karoo",
-          "cloth": 4,
-          "odds": "12/1",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 70,
-          "rp": 5,
-          "total": 10,
           "sweep": false
         },
         {
@@ -243,18 +231,6 @@
           "sweep": false
         },
         {
-          "horse": "Nine Petals",
-          "cloth": 10,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 42,
-          "rp": 1,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Blue Odyssey",
           "cloth": 11,
           "odds": "16/1",
@@ -279,9 +255,9 @@
       "class": "5",
       "distance": "3m 1f 71y",
       "going": "Good",
-      "n": 11,
-      "top_horse": "Carrhill",
-      "top_total": 9,
+      "n": 9,
+      "top_horse": "Rebel Intentions",
+      "top_total": 8,
       "sweep": null,
       "runners": [
         {
@@ -292,32 +268,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 98,
-          "rp": 1,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Dillarchie",
-          "cloth": 2,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 97,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Carrhill",
-          "cloth": 3,
-          "odds": "11/4",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 102,
-          "rp": 4,
-          "total": 9,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -328,8 +280,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 99,
-          "rp": 2,
-          "total": 4,
+          "rp": 3,
+          "total": 5,
           "sweep": false
         },
         {
@@ -340,8 +292,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 96,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -376,8 +328,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 3,
-          "total": 5,
+          "rp": 4,
+          "total": 6,
           "sweep": false
         },
         {
@@ -412,8 +364,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 96,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         }
       ],
@@ -693,7 +645,7 @@
       "class": "",
       "distance": "1m 7f 170y",
       "going": "Yielding to soft",
-      "n": 16,
+      "n": 15,
       "top_horse": "Rum Tum Tiger",
       "top_total": 9,
       "sweep": null,
@@ -720,18 +672,6 @@
           "rp_rpr": 121,
           "rp": 5,
           "total": 9,
-          "sweep": false
-        },
-        {
-          "horse": "Itica",
-          "cloth": 3,
-          "odds": "5/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
           "sweep": false
         },
         {
@@ -903,7 +843,7 @@
       "class": "4",
       "distance": "1m 7f 156y",
       "going": "Good",
-      "n": 9,
+      "n": 8,
       "top_horse": "Central Command",
       "top_total": 9,
       "sweep": null,
@@ -942,18 +882,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Gwen's Girl",
-          "cloth": 4,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 92,
-          "rp": 3,
-          "total": 5,
           "sweep": false
         },
         {
@@ -1000,8 +928,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 89,
-          "rp": 2,
-          "total": 3,
+          "rp": 3,
+          "total": 4,
           "sweep": false
         },
         {
@@ -1012,8 +940,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 89,
-          "rp": 2,
-          "total": 3,
+          "rp": 3,
+          "total": 4,
           "sweep": false
         }
       ],
@@ -1227,7 +1155,7 @@
       "class": "",
       "distance": "1m 7f 170y",
       "going": "Yielding to soft",
-      "n": 25,
+      "n": 22,
       "top_horse": "Bulgaden Castle",
       "top_total": 10,
       "sweep": null,
@@ -1341,18 +1269,6 @@
           "sweep": false
         },
         {
-          "horse": "Way With Words",
-          "cloth": 10,
-          "odds": "20/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Kinbara Fiftyfifty",
           "cloth": 11,
           "odds": "12/1",
@@ -1425,18 +1341,6 @@
           "sweep": false
         },
         {
-          "horse": "Rocky Alfonso",
-          "cloth": 17,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
           "horse": "Mrs Wright",
           "cloth": 18,
           "odds": "50/1",
@@ -1470,18 +1374,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Getinthekew",
-          "cloth": 21,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -1545,7 +1437,7 @@
       "class": "4",
       "distance": "2m 161y",
       "going": "Good-good to firm in places",
-      "n": 14,
+      "n": 11,
       "top_horse": "Quickkick",
       "top_total": 10,
       "sweep": null,
@@ -1623,30 +1515,6 @@
           "sweep": false
         },
         {
-          "horse": "Frenati",
-          "cloth": 7,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 89,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Diamonds And Denim",
-          "cloth": 8,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
           "horse": "Wild Wescht",
           "cloth": 9,
           "odds": "5/1",
@@ -1704,18 +1572,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Cal Ok",
-          "cloth": 14,
-          "odds": "16/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 93,
-          "rp": 2,
-          "total": 4,
           "sweep": false
         }
       ],
@@ -2115,9 +1971,9 @@
       "class": "4",
       "distance": "1m 7f 169y",
       "going": "Standard",
-      "n": 9,
+      "n": 8,
       "top_horse": "Rogue Empire",
-      "top_total": 8,
+      "top_total": 9,
       "sweep": null,
       "runners": [
         {
@@ -2128,20 +1984,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 84,
-          "rp": 3,
-          "total": 7,
-          "sweep": false
-        },
-        {
-          "horse": "Barenboim",
-          "cloth": 2,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 87,
-          "rp": 5,
-          "total": 7,
+          "rp": 4,
+          "total": 8,
           "sweep": false
         },
         {
@@ -2152,8 +1996,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 84,
-          "rp": 3,
-          "total": 5,
+          "rp": 4,
+          "total": 6,
           "sweep": false
         },
         {
@@ -2164,8 +2008,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 81,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -2176,8 +2020,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 84,
-          "rp": 3,
-          "total": 6,
+          "rp": 4,
+          "total": 7,
           "sweep": false
         },
         {
@@ -2188,8 +2032,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 82,
-          "rp": 1,
-          "total": 6,
+          "rp": 2,
+          "total": 7,
           "sweep": false
         },
         {
@@ -2212,8 +2056,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 83,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -2224,8 +2068,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 85,
-          "rp": 4,
-          "total": 8,
+          "rp": 5,
+          "total": 9,
           "sweep": false
         }
       ],
@@ -2355,7 +2199,7 @@
       "class": "4",
       "distance": "2m 3f 83y",
       "going": "Good to soft-soft in places",
-      "n": 14,
+      "n": 13,
       "top_horse": "Catch On Me",
       "top_total": 10,
       "sweep": null,
@@ -2364,18 +2208,6 @@
           "horse": "Tommy Pickles",
           "cloth": 1,
           "odds": "7/4",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Kap Boy",
-          "cloth": 2,
-          "odds": "16/1",
           "tf": 4,
           "atr": 0,
           "atr_rating": null,
@@ -2541,7 +2373,7 @@
       "class": "",
       "distance": "1m 7f 170y",
       "going": "Yielding to soft",
-      "n": 17,
+      "n": 16,
       "top_horse": "Wild Wild Wind",
       "top_total": 7,
       "sweep": null,
@@ -2736,18 +2568,6 @@
           "rp_rpr": 89,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Awayoutback",
-          "cloth": 17,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 88,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         }
       ],
@@ -3111,7 +2931,7 @@
       "class": "",
       "distance": "2m 3f 136y",
       "going": "Yielding to soft",
-      "n": 14,
+      "n": 13,
       "top_horse": "Sine Qua Non",
       "top_total": 9,
       "sweep": null,
@@ -3172,8 +2992,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 59,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -3220,8 +3040,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 72,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -3234,18 +3054,6 @@
           "rp_rpr": 25,
           "rp": 0,
           "total": 1,
-          "sweep": false
-        },
-        {
-          "horse": "Getaway Tobin",
-          "cloth": 11,
-          "odds": "150/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 73,
-          "rp": 2,
-          "total": 3,
           "sweep": false
         },
         {
@@ -3288,120 +3096,6 @@
       "verdicts": {
         "atr": "",
         "rp": "by Dave Stephens: Preference is for the race-fit SINE QUA NON (nap) who ran very well in a 2m6f maiden here last month and this shorter trip should suit."
-      }
-    },
-    {
-      "time": "14:45",
-      "meeting": "Exeter",
-      "name": "PricedUp Boosts And BOG Handicap Chase",
-      "class": "5",
-      "distance": "2m 3f 48y",
-      "going": "Good-good to firm in places",
-      "n": 8,
-      "top_horse": "Universal Secret",
-      "top_total": 9,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Kingcormac",
-          "cloth": 1,
-          "odds": "5/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 99,
-          "rp": 2,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Universal Secret",
-          "cloth": 2,
-          "odds": "9/4",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 106,
-          "rp": 5,
-          "total": 9,
-          "sweep": false
-        },
-        {
-          "horse": "Mountain Port",
-          "cloth": 3,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 94,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Lelant",
-          "cloth": 4,
-          "odds": "8/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 97,
-          "rp": 1,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Rangatira Jack",
-          "cloth": 5,
-          "odds": "5/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 104,
-          "rp": 4,
-          "total": 7,
-          "sweep": false
-        },
-        {
-          "horse": "L'empire Vert",
-          "cloth": 6,
-          "odds": "12/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 99,
-          "rp": 2,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Georges Street",
-          "cloth": 7,
-          "odds": "8/1",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 101,
-          "rp": 3,
-          "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Senor Diaz",
-          "cloth": 8,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 88,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": "by Tim Mitchell: Universal Secret should be sharper for his comeback run but preference is for GEORGES STREET , whose chase debut form reads well."
       }
     },
     {
@@ -3573,7 +3267,7 @@
       "class": "",
       "distance": "2m 3f 136y",
       "going": "Yielding to soft",
-      "n": 25,
+      "n": 21,
       "top_horse": "Tudorista",
       "top_total": 9,
       "sweep": null,
@@ -3610,20 +3304,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 101,
-          "rp": 1,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "The Ducks Walk",
-          "cloth": 4,
-          "odds": "7/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 103,
-          "rp": 3,
-          "total": 7,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -3646,8 +3328,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 101,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -3658,8 +3340,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 102,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -3682,20 +3364,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Shanroe Nelson",
-          "cloth": 10,
-          "odds": "20/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 101,
           "rp": 1,
-          "total": 3,
+          "total": 4,
           "sweep": false
         },
         {
@@ -3718,8 +3388,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 102,
-          "rp": 2,
-          "total": 5,
+          "rp": 3,
+          "total": 6,
           "sweep": false
         },
         {
@@ -3766,8 +3436,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -3778,8 +3448,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 101,
-          "rp": 1,
-          "total": 3,
+          "rp": 2,
+          "total": 4,
           "sweep": false
         },
         {
@@ -3790,8 +3460,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 102,
-          "rp": 2,
-          "total": 4,
+          "rp": 3,
+          "total": 5,
           "sweep": false
         },
         {
@@ -3802,8 +3472,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -3826,8 +3496,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -3838,8 +3508,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 100,
-          "rp": 0,
-          "total": 3,
+          "rp": 1,
+          "total": 4,
           "sweep": false
         },
         {
@@ -3852,30 +3522,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Lar Na Pairce",
-          "cloth": 24,
-          "odds": "100/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Gethegoodtimesroll",
-          "cloth": 25,
-          "odds": "100/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         }
       ],
@@ -4209,127 +3855,13 @@
       }
     },
     {
-      "time": "15:27",
-      "meeting": "Punchestown",
-      "name": "Merry Christmas From All At Matchbook Flat Race",
-      "class": "",
-      "distance": "1m 7f 170y",
-      "going": "Yielding to soft",
-      "n": 8,
-      "top_horse": "Airforce Marshal",
-      "top_total": 10,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Order Of The King",
-          "cloth": 1,
-          "odds": "12/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 97,
-          "rp": 2,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Airforce Marshal",
-          "cloth": 2,
-          "odds": "7/4",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 107,
-          "rp": 5,
-          "total": 10,
-          "sweep": false
-        },
-        {
-          "horse": "Native Deal",
-          "cloth": 3,
-          "odds": "5/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 105,
-          "rp": 4,
-          "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Quinlan",
-          "cloth": 4,
-          "odds": "9/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "The Gloves Are Off",
-          "cloth": 5,
-          "odds": "5/1",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 86,
-          "rp": 1,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Moot Hall",
-          "cloth": 6,
-          "odds": "16/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 100,
-          "rp": 3,
-          "total": 6,
-          "sweep": false
-        },
-        {
-          "horse": "Abel To Run",
-          "cloth": 7,
-          "odds": "16/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Cappacurry Khan",
-          "cloth": 8,
-          "odds": "33/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": "by Dave Stephens: AIRFORCE MARSHAL shaped with real promise at Navan last time and he should improve for that run."
-      }
-    },
-    {
       "time": "15:45",
       "meeting": "Exeter",
       "name": "Corinthian Spirit Amateur Jockeys' Handicap Hurdle",
       "class": "5",
       "distance": "2m 5f 137y",
       "going": "Good-good to firm in places",
-      "n": 9,
+      "n": 8,
       "top_horse": "Berry Edge",
       "top_total": 8,
       "sweep": null,
@@ -4356,18 +3888,6 @@
           "rp_rpr": 99,
           "rp": 3,
           "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Hillsin",
-          "cloth": 3,
-          "odds": "10/1",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 98,
-          "rp": 2,
-          "total": 7,
           "sweep": false
         },
         {
@@ -4971,7 +4491,7 @@
       "class": "5",
       "distance": "1m 2f",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Exotic Baby",
       "top_total": 5,
       "sweep": null,
@@ -5082,18 +4602,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "City Of Kings",
-          "cloth": 10,
-          "odds": "66/1",
-          "tf": 1,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 1,
           "sweep": false
         }
       ],
