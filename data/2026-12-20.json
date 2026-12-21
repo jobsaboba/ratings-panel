@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T05:48:32+00:00",
+  "generated": "2026-12-21T06:05:55+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -255,7 +255,7 @@
       "class": "5",
       "distance": "6f 1y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Heart of Glass",
       "top_total": 10,
       "sweep": null,
@@ -280,8 +280,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 78,
-          "rp": 2,
-          "total": 6,
+          "rp": 3,
+          "total": 7,
           "sweep": false
         },
         {
@@ -292,19 +292,7 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 77,
-          "rp": 1,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Goldtrader",
-          "cloth": 4,
-          "odds": "7/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 79,
-          "rp": 3,
+          "rp": 2,
           "total": 6,
           "sweep": false
         },
@@ -352,8 +340,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 72,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -387,127 +375,13 @@
       }
     },
     {
-      "time": "12:45",
-      "meeting": "Fakenham",
-      "name": "Sky Bet For The Fans Mares' Novices' Handicap Hurdle",
-      "class": "5",
-      "distance": "2m 3y",
-      "going": "Good-good to soft in places",
-      "n": 8,
-      "top_horse": "Lets Go Mo",
-      "top_total": 8,
-      "sweep": null,
-      "runners": [
-        {
-          "horse": "Zaraquelle",
-          "cloth": 1,
-          "odds": "7/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 95,
-          "rp": 3,
-          "total": 7,
-          "sweep": false
-        },
-        {
-          "horse": "Lets Go Mo",
-          "cloth": 2,
-          "odds": "11/4",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 95,
-          "rp": 3,
-          "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Chloe's Courage",
-          "cloth": 3,
-          "odds": "10/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 91,
-          "rp": 1,
-          "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Assured",
-          "cloth": 4,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 95,
-          "rp": 3,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Amberelli",
-          "cloth": 5,
-          "odds": "5/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 99,
-          "rp": 4,
-          "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "Crystal Jet",
-          "cloth": 6,
-          "odds": "12/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 93,
-          "rp": 2,
-          "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Lilycala",
-          "cloth": 7,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 86,
-          "rp": 0,
-          "total": 2,
-          "sweep": false
-        },
-        {
-          "horse": "Mc'flo",
-          "cloth": 8,
-          "odds": "11/2",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 100,
-          "rp": 5,
-          "total": 8,
-          "sweep": false
-        }
-      ],
-      "verdicts": {
-        "atr": "",
-        "rp": "by Ben Hutton: Having won in first-time cheekpieces at Uttoxeter last month, AMBERELLI (nap) is taken to follow up. Lets Go Mo may be the danger."
-      }
-    },
-    {
       "time": "13:03",
       "meeting": "Lingfield",
       "name": "AWC Season 14 EBF Novice Stakes (GBB Race)",
       "class": "3",
       "distance": "7f 1y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Force Of Light",
       "top_total": 10,
       "sweep": null,
@@ -570,18 +444,6 @@
           "rp_rpr": 79,
           "rp": 4,
           "total": 7,
-          "sweep": false
-        },
-        {
-          "horse": "Albion Beauty",
-          "cloth": 6,
-          "odds": "50/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 62,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
