@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T05:55:56+00:00",
+  "generated": "2026-12-23T05:50:04+00:00",
   "cap": 15,
   "sources": {
     "timeform": "ok",
@@ -153,9 +153,9 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "n": 10,
-      "top_horse": "Silver Salver",
-      "top_total": 5,
+      "n": 8,
+      "top_horse": "Character Testing",
+      "top_total": 4,
       "sweep": null,
       "runners": [
         {
@@ -186,18 +186,6 @@
           "horse": "Ez Tiger",
           "cloth": 3,
           "odds": "5/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Inca Prince",
-          "cloth": 4,
-          "odds": "11/2",
           "tf": 3,
           "atr": 0,
           "atr_rating": null,
@@ -255,18 +243,6 @@
           "sweep": false
         },
         {
-          "horse": "Silver Salver",
-          "cloth": 9,
-          "odds": "13/2",
-          "tf": 5,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 5,
-          "sweep": false
-        },
-        {
           "horse": "Fedneys Park",
           "cloth": 10,
           "odds": "16/1",
@@ -291,7 +267,7 @@
       "class": "3",
       "distance": "3m 4f 178y",
       "going": "Soft",
-      "n": 9,
+      "n": 8,
       "top_horse": "Passing Well",
       "top_total": 8,
       "sweep": null,
@@ -306,18 +282,6 @@
           "rp_rpr": 134,
           "rp": 3,
           "total": 8,
-          "sweep": false
-        },
-        {
-          "horse": "My Gift To You",
-          "cloth": 2,
-          "odds": "9/2",
-          "tf": 4,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": 133,
-          "rp": 2,
-          "total": 6,
           "sweep": false
         },
         {
@@ -340,8 +304,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 132,
-          "rp": 1,
-          "total": 4,
+          "rp": 2,
+          "total": 5,
           "sweep": false
         },
         {
@@ -352,8 +316,8 @@
           "atr": 0,
           "atr_rating": null,
           "rp_rpr": 131,
-          "rp": 0,
-          "total": 2,
+          "rp": 1,
+          "total": 3,
           "sweep": false
         },
         {
@@ -669,7 +633,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "n": 12,
+      "n": 10,
       "top_horse": "Sarah's Sister",
       "top_total": 5,
       "sweep": null,
@@ -708,18 +672,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 5,
-          "sweep": false
-        },
-        {
-          "horse": "Yeats' Legacy",
-          "cloth": 4,
-          "odds": "6/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 3,
           "sweep": false
         },
         {
@@ -768,18 +720,6 @@
           "rp_rpr": null,
           "rp": 0,
           "total": 4,
-          "sweep": false
-        },
-        {
-          "horse": "Grey Day",
-          "cloth": 9,
-          "odds": "25/1",
-          "tf": 2,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
-          "total": 2,
           "sweep": false
         },
         {
@@ -1551,7 +1491,7 @@
       "class": "6",
       "distance": "5f 21y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Showtime Mahomes",
       "top_total": 8,
       "sweep": null,
@@ -1613,18 +1553,6 @@
           "atr_rating": null,
           "rp_rpr": 69,
           "rp": 1,
-          "total": 3,
-          "sweep": false
-        },
-        {
-          "horse": "Ellie's De Vega",
-          "cloth": 6,
-          "odds": "20/1",
-          "tf": 3,
-          "atr": 0,
-          "atr_rating": null,
-          "rp_rpr": null,
-          "rp": 0,
           "total": 3,
           "sweep": false
         },
